@@ -2,7 +2,7 @@
 
 **Check in, play games, have fun.**
 
-Local Link Leagues (L3) is a free app for coordinating and keeping track
+Local Link Leagues (L3) is an app for coordinating and keeping track
 of games with people at local taprooms, cafés and bars. It takes care of
 check-ins, scores, stats and rewards, so the time you spend together is
 about the people, not the administration.
